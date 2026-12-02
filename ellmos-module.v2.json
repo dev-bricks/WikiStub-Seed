@@ -6,6 +6,11 @@
   "kind": "dataset",
   "status": "released",
   "visibility": "public",
+  "languages": ["de", "en", "es", "ja", "ru", "zh"],
+  "docs": {
+    "readme": "README.md",
+    "doc_de": "README_de.md"
+  },
   "provides": [
     "knowledge.dataset.wikistub",
     "knowledge.seed.multilingual"
