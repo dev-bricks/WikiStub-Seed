@@ -396,9 +396,9 @@ WikiStub-Seed is part of the **dev-bricks** developer suite and the wider **open
 | [`dev-bricks/safe-start-for-codex`](https://github.com/dev-bricks/safe-start-for-codex) | dev-bricks | Safe initialization and verification for development workspaces |
 | [`dev-bricks/automation-master`](https://github.com/dev-bricks/automation-master) | dev-bricks | Automated release management and workflow orchestration |
 | [`dev-bricks/automizer-for-claude-desktop`](https://github.com/dev-bricks/automizer-for-claude-desktop) | dev-bricks | Claude Desktop scheduled task and workflow automation utility |
-| [`ellmos-ai/project-docs-template`](https://github.com/ellmos-ai/project-docs-template) | ellmos-ai | Documentation template and generator |
-| [`ellmos-ai/policy-registry`](https://github.com/ellmos-ai/policy-registry) | ellmos-ai | Declarative governance and machine-readable policy enforcement engine |
-| [`ellmos-ai/sqlite-transit-sync`](https://github.com/ellmos-ai/sqlite-transit-sync) | ellmos-ai | Local SQLite synchronization and replication project |
+| [`open201miles/project-docs-template`](https://github.com/open201miles/project-docs-template) | ellmos-ai | Documentation template and generator |
+| [`open201miles/policy-registry`](https://github.com/open201miles/policy-registry) | ellmos-ai | Declarative governance and machine-readable policy enforcement engine |
+| [`open201miles/sqlite-transit-sync`](https://github.com/open201miles/sqlite-transit-sync) | ellmos-ai | Local SQLite synchronization and replication project |
 | [`doc-bricks/PDFtoPDFocr`](https://github.com/doc-bricks/PDFtoPDFocr) | doc-bricks | OCR tool for PDF files |
 | [`doc-bricks/MediaBrain`](https://github.com/doc-bricks/MediaBrain) | doc-bricks | Multimedia indexing and transcription tools |
 | [`doc-bricks/DokuReader`](https://github.com/doc-bricks/DokuReader) | doc-bricks | Document reader and semantic exploration desktop environment |
